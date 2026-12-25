@@ -1,5 +1,7 @@
 # lc-facts-reconcile — deployment
 
+> **State since 24 Dec 2026.** The scheduled job is cancelled and stays off; this agent is run by hand when a task needs it. Everything below records how the scheduled deployment worked and is kept as history. Do not reinstall the schedule.
+
 **Status (2026-05-31).** Iterate-2 shipped (cross-surface matcher). Deployed to **Mac launchd** 2026-05-31, replacing an earlier broken plist (see below).
 
 Launchd test-fire on 2026-05-31: 71 series scanned, 1784 products, **75 R0-live disagreements** surfaced (catalogue-wide `series.metaobject.location` drift between live Shopify metaobjects and the R2 research files), report written, ~$0 (no LLM loop). The `op run` Shopify auth path worked headlessly under launchd.
